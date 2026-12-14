@@ -1,0 +1,6 @@
+{
+  "name": "KatalisPOS — Sistem Kasir & Inventori Pintar",
+  "description": "Aplikasi Point of Sale (POS) modern dengan manajemen stok real-time, multi-metode pembayaran, parkir pesanan, shift kasir, dan laporan analitik responsif untuk desktop & mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

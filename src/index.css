@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body, .font-mono, .tabular-nums {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Modern thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-area, #print-area * {
+    visibility: visible;
+  }
+  #print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+.pdf-export-flat {
+  width: 760px !important;
+  max-width: 760px !important;
+  min-width: 760px !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.pdf-export-flat .no-print {
+  display: none !important;
+}
+
+.pdf-export-flat .doc-header-flex {
+  flex-direction: row !important;
+  align-items: flex-start !important;
+}
+
+.pdf-export-flat .doc-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.pdf-export-flat .doc-text-right {
+  text-align: right !important;
+}
+
+.pdf-export-flat .doc-align-end {
+  align-items: flex-end !important;
+  align-self: flex-end !important;
+  text-align: right !important;
+}
+
+.pdf-export-flat .doc-totals-box {
+  width: 18rem !important;
+}
+
+.pdf-export-flat .doc-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
